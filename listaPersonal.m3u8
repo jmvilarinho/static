@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="M+ LALIGA TV 1" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-laliga-1.png" group-title="Eventos Hoxe" tvg-name="📺 M+Liga 1080 N",📺 M+Liga 1080 N
+http://127.0.0.1:6878/ace/getstream?id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38&.mp4
+#EXTINF:-1 tvg-id="DAZN" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-0.png" group-title="Eventos Hoxe" tvg-name="📺 DAZN Liga Shickat",📺 DAZN Liga Shickat
+http://127.0.0.1:6878/ace/getstream?id=3097d7e7ff0fe414711ee067a841168b6f5671cb&.mp4
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-es-eurosport-1-615.png" group-title="Eurosport" tvg-name="EUROSPORT 1 FHD --> NEW ERA",EUROSPORT 1 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=bae98f69fbf867550b4f73b4eb176dae84d7f909&.mp4
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-es-eurosport-2-616.png" group-title="Eurosport" tvg-name="EUROSPORT 2 FHD --> NEW ERA",EUROSPORT 2 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=dc4ccb9e72550bc72be9360aa7d77e337ad11ecc&.mp4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 1" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-liga-de-campeones-01.png" group-title="M.L. Campeones" tvg-name="LIGA DE CAMPEONES FHD --> NEW ERA",LIGA DE CAMPEONES FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc&.mp4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-liga-de-campeones-02.png" group-title="M.L. Campeones" tvg-name="LIGA DE CAMPEONES 2 FHD --> NEW ERA",LIGA DE CAMPEONES 2 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=c6a3673f6a37b1bd3cf31fdd6404dd33d48cfccb&.mp4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-liga-de-campeones-03.png" group-title="M.L. Campeones" tvg-name="LIGA DE CAMPEONES 3 FHD --> NEW ERA",LIGA DE CAMPEONES 3 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=17b8bc4bf8e29547b0071c742e3d7da3bcbc484d&.mp4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-liga-de-campeones-04.png" group-title="M.L. Campeones" tvg-name="LIGA DE CAMPEONES 4 FHD --> NEW ERA",LIGA DE CAMPEONES 4 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=77998f8161373611ff6b348e7eda5b4e97d3ec29&.mp4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-liga-de-campeones-05.png" group-title="M.L. Campeones" tvg-name="LIGA DE CAMPEONES 5 FHD --> NEW ERA",LIGA DE CAMPEONES 5 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=cb6410a6355a645cfc6f6f5a7c7d71298fcbc2c5&.mp4
+#EXTINF:-1 tvg-id="Movistar plus+" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-plus-1475.png" group-title="Movistar Plus+" tvg-name="MOVISTAR PLUS FHD --> NEW ERA",MOVISTAR PLUS FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=b2a4d1eba9b46df5f52a87105df779f9d39abeb4&.mp4
+#EXTINF:-1 tvg-id="M+ Vamos" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-vamos.png" group-title="Movistar Plus+" tvg-name="M+ Vamos 720p *",M+ Vamos 720p *
+http://127.0.0.1:6878/ace/getstream?id=efe6240756d0daaf1555b354d11f7c7307377069&.mp4
+#EXTINF:-1 tvg-id="I156.32281.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-us-nba-tv.png" group-title="NBA" tvg-name="NBA NETWORK --> NEW ERA",NBA NETWORK --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=8a0a371e2cda52d162c960400e9f55fffddfd46d&.mp4
+#EXTINF:-1 tvg-id="bein" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-bein-sports.png" group-title="Bein Sports" tvg-name="BEIN SPORTS 1 FHD --> NEW ERA",BEIN SPORTS 1 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=eb882a774ddf9f4cf83f3d50fc9a8d3c629f6659&.mp4
+#EXTINF:-1 tvg-id="bt" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-bt-sport.png" group-title="BT Sport" tvg-name="BT Sport 1 [UK] --> NEW LOOP",BT Sport 1 [UK] --> NEW LOOP
+http://127.0.0.1:6878/ace/getstream?id=fc5089d8e1519872fdf951779ccbca913acc9bce&.mp4
+#EXTINF:-1 tvg-id="bundesliga" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/league-bundesliga-4.png" group-title="Bundesliga" tvg-name="BUNDESLIGA 1 FHD --> NEW ERA",BUNDESLIGA 1 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=cb18d080d81f7fccf26b7723ce6a5d86d31220db&.mp4
+#EXTINF:-1 tvg-id="DAZN F1" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-formula-1-366.png" group-title="DAZN F1" tvg-name="DAZN F1 FHD --> NEW ERA",DAZN F1 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=6422e8bc34282871634c81947be093c04ad1bb29&.mp4
+#EXTINF:-1 tvg-id="DAZN LALIGA" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-laliga-1.png" group-title="DAZN LaLiga" tvg-name="DAZN LA LIGA 1 FHD --> ELCANO",DAZN LA LIGA 1 FHD --> ELCANO
+http://127.0.0.1:6878/ace/getstream?id=110d441ddc9713a7452588770d2bc85504672f47&.mp4
+#EXTINF:-1 tvg-id="DAZN LALIGA 2" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-laliga-2.png" group-title="DAZN LaLiga" tvg-name="DAZN LA LIGA 2 FHD --> ELCANO",DAZN LA LIGA 2 FHD --> ELCANO
+http://127.0.0.1:6878/ace/getstream?id=51dbbfb42f8091e4ea7a2186b566a40e780953d9&.mp4
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-1-es-2510.png" group-title="DAZN" tvg-name="DAZN 1 FHD --> NEW ERA",DAZN 1 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=6538b79ce0da657d8455d1da6a5f342398899a0e&.mp4
+#EXTINF:-1 tvg-id="DAZN 2" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-2-es-2511.png" group-title="DAZN" tvg-name="DAZN 2 FHD --> NEW ERA",DAZN 2 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=8b081c8afbd9beafc8c5fbf0115eb36eadb07a35&.mp4
+#EXTINF:-1 tvg-id="DAZN 3" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-3-es-2524.png" group-title="DAZN" tvg-name="DAZN 3 FHD --> NEW ERA",DAZN 3 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=d641cd0fca0f467b3130754a091e2f4d22e68eb1&.mp4
+#EXTINF:-1 tvg-id="DAZN 4" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-dazn-4-es-2525.png" group-title="DAZN" tvg-name="DAZN 4 FHD --> NEW ERA",DAZN 4 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=7e27e46c25d4308d16098d9dc67fcd8736e8c1f0&.mp4
+#EXTINF:-1 tvg-id="tv-motor" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-motor.png" group-title="Motor" tvg-name="AUTOMOTORSPORT HD --> NEW LOOP",AUTOMOTORSPORT HD --> NEW LOOP
+http://127.0.0.1:6878/ace/getstream?id=610993aea3a2bfd509594334b7461ce96900f54c&.mp4
+#EXTINF:-1 tvg-id="M+ Deportes 1" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-deportes-1.png" group-title="M+ Deportes" tvg-name="MOVISTAR DEPORTES FHD --> NEW ERA",MOVISTAR DEPORTES FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=ef9dcc4eaac36a0f608b52a31f8ab237859e071a&.mp4
+#EXTINF:-1 tvg-id="M+ Deportes 2" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-deportes-2.png" group-title="M+ Deportes" tvg-name="MOVISTAR DEPORTES 2 FHD --> NEW ERA",MOVISTAR DEPORTES 2 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=edd06f11e1cef292a1d795e15207ef2f580e298c&.mp4
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-deportes-3.png" group-title="M+ Deportes" tvg-name="MOVISTAR DEPORTES 3 FHD --> NEW ERA",MOVISTAR DEPORTES 3 FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=753d4b1f7c4ef43238b5cf23b05572b550a44eee&.mp4
+#EXTINF:-1 tvg-id="Movistar" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-1475.png" group-title="Movistar" tvg-name="MOVISTAR ACCION FHD --> NEW ERA",MOVISTAR ACCION FHD --> NEW ERA
+http://127.0.0.1:6878/ace/getstream?id=102bcb79ca391e37ac1fc9ee77dc53440d0a59ce&.mp4
+#EXTINF:-1 tvg-id="premier" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-premier-sport.png" group-title="Premier Sport" tvg-name="PREMIER SPORTS 1 --> NEW LOOP",PREMIER SPORTS 1 --> NEW LOOP
+http://127.0.0.1:6878/ace/getstream?id=75a56863b6fe0407ad4305b4d7ee5643c3923565&.mp4
+#EXTINF:-1 tvg-id="ziggo" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-ziggo.png" group-title="Ziggo Sports" tvg-name="ZIGGO SPORT --> NEW LOOP",ZIGGO SPORT --> NEW LOOP
+http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058&.mp4
