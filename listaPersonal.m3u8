@@ -20,7 +20,7 @@ http://127.0.0.1:6878/ace/getstream?id=cb6410a6355a645cfc6f6f5a7c7d71298fcbc2c5&
 #EXTINF:-1 tvg-id="Movistar plus+" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-movistar-plus-1475.png" group-title="Movistar Plus+" tvg-name="MOVISTAR PLUS FHD --> NEW ERA",MOVISTAR PLUS FHD --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=b2a4d1eba9b46df5f52a87105df779f9d39abeb4&.mp4
 #EXTINF:-1 tvg-id="M+ Vamos" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-vamos.png" group-title="Movistar Plus+" tvg-name="M+ Vamos 720p *",M+ Vamos 720p *
-http://127.0.0.1:6878/ace/getstream?id=efe6240756d0daaf1555b354d11f7c7307377069&.mp4
+http://127.0.0.1:6878/ace/getstream?id=d1a9a189464dcfe3db3677444e4992397d90dd91&.mp4
 #EXTINF:-1 tvg-id="I156.32281.schedulesdirect.org" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-us-nba-tv.png" group-title="NBA" tvg-name="NBA NETWORK --> NEW ERA",NBA NETWORK --> NEW ERA
 http://127.0.0.1:6878/ace/getstream?id=8a0a371e2cda52d162c960400e9f55fffddfd46d&.mp4
 #EXTINF:-1 tvg-id="bein" tvg-logo="https://raw.githubusercontent.com/jmvilarinho/static/main/images/tv-station-bein-sports.png" group-title="Bein Sports" tvg-name="BEIN SPORTS 1 FHD --> NEW ERA",BEIN SPORTS 1 FHD --> NEW ERA
